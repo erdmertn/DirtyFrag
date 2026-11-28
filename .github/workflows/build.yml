@@ -1,11 +1,7 @@
-name: Build
+name: Build KO for 6.6.92-android15-8
 
 on:
   push:
-    branches: [master, main]
-    tags: ['v*']
-  pull_request:
-    branches: [master, main]
   workflow_dispatch:
 
 # The tag push creates the GitHub Release, which needs contents: write. Without this the
